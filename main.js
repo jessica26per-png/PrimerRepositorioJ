@@ -17,3 +17,24 @@ if(edad >= 18){
 } else {
     console.log("Eres menor de edad");
 }
+let x = 3;
+
+function casos(x){
+    switch (x) {
+    case 0:
+        console.log("caso 0, aquí se detiene el programa");
+    break;
+    
+    case 1:
+        console.log("caso 1, aquí se detiene el programa");
+    break;
+    
+    case 2:
+        console.log("caso 2, aquí s detiene el programa");
+    break;
+    
+    default:
+        console.log("No coincide con ningun caso");
+}
+}
+}
